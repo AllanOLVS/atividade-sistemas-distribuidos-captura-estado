@@ -8,9 +8,9 @@ import os
 
 # Configuração fixa para os 3 processos 
 PROCESSOS = {
-    1: ('127.0.0.1', 5001),
-    2: ('127.0.0.1', 5002),
-    3: ('127.0.0.1', 5003)
+    1: ('127.0.0.1', 9001),
+    2: ('127.0.0.1', 9002),
+    3: ('127.0.0.1', 9003)
 }
 
 class ProcessoDistribuido:

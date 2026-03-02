@@ -1,0 +1,34 @@
+
+============================================================
+       RELATÓRIO FINAL - ESTADO GLOBAL CAPTURADO
+============================================================
+
+Protocolo utilizado: Chandy-Lamport
+Snapshot iniciado pelo Processo P1
+
+------------------------------------------------------------
+ESTADO DE CADA PROCESSO:
+------------------------------------------------------------
+  Processo P1:
+    Contador Local: 22
+    Estado: OFF
+    Relógio de Lamport: 36
+
+  Processo P2:
+    Contador Local: 18
+    Estado: OFF
+    Relógio de Lamport: 37
+
+  Processo P3:
+    Contador Local: 25
+    Estado: ON
+    Relógio de Lamport: 37
+
+------------------------------------------------------------
+MENSAGENS EM TRÂNSITO:
+------------------------------------------------------------
+  Nenhuma mensagem em trânsito no momento da captura.
+
+============================================================
+       FIM DO RELATÓRIO
+============================================================

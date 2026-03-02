@@ -1,0 +1,308 @@
+[P2 | Relógio: 0] Processo 2 iniciado na porta 9002.
+[P2 | Relógio: 1] Evento de ENVIO para P3. Contador: 1, Estado: ON
+[P2 | Relógio: 4] Recebeu mensagem de P3. Dados: Dado_97
+[P2 | Relógio: 5] Evento INTERNO. Contador: 3, Estado: OFF
+[P2 | Relógio: 6] Evento de ENVIO para P3. Contador: 4, Estado: OFF
+[P2 | Relógio: 7] Evento de ENVIO para P1. Contador: 5, Estado: OFF
+[P2 | Relógio: 12] Recebeu mensagem de P1. Dados: Dado_86
+[P2 | Relógio: 13] Evento de ENVIO para P3. Contador: 7, Estado: OFF
+[P2 | Relógio: 14] Evento de ENVIO para P3. Contador: 8, Estado: OFF
+[P2 | Relógio: 15] Evento de ENVIO para P3. Contador: 9, Estado: OFF
+[P2 | Relógio: 21] Recebeu mensagem de P3. Dados: Dado_12
+[P2 | Relógio: 22] Recebeu mensagem de P3. Dados: Dado_21
+[P2 | Relógio: 23] Evento de ENVIO para P3. Contador: 12, Estado: OFF
+[P2 | Relógio: 24] Recebeu mensagem de P1. Dados: Dado_28
+[P2 | Relógio: 25] Evento de ENVIO para P3. Contador: 14, Estado: OFF
+[P2 | Relógio: 26] Evento de ENVIO para P1. Contador: 15, Estado: OFF
+[P2 | Relógio: 27] Evento de ENVIO para P3. Contador: 16, Estado: OFF
+[P2 | Relógio: 28] Evento INTERNO. Contador: 17, Estado: OFF
+[P2 | Relógio: 35] Recebeu mensagem de P3. Dados: Dado_35
+[P2 | Relógio: 37] Recebeu MARKER de P1
+[P2 | Relógio: 37] --- ESTADO LOCAL CAPTURADO: Contador=18, Estado=OFF ---
+[P2 | Relógio: 38] Recebeu MARKER de P3
+[P2 | Relógio: 38] Snapshot local concluído.
+
+==================================================
+SNAPSHOT CONCLUÍDO EM P2
+  Estado Local - Contador: 18, Estado: OFF
+  Relógio de Lamport: 37
+  Mensagens em Trânsito:
+    -> De P1: nenhuma
+    -> De P3: nenhuma
+==================================================
+
+[P2 | Relógio: 39] Recebeu estado do snapshot de P3
+[P2 | Relógio: 40] Evento INTERNO. Contador: 19, Estado: OFF
+[P2 | Relógio: 41] Evento de ENVIO para P3. Contador: 20, Estado: OFF
+[P2 | Relógio: 50] Recebeu mensagem de P1. Dados: Dado_27
+[P2 | Relógio: 51] Evento INTERNO. Contador: 22, Estado: ON
+[P2 | Relógio: 52] Recebeu mensagem de P3. Dados: Dado_13
+[P2 | Relógio: 53] Evento de ENVIO para P3. Contador: 24, Estado: ON
+[P2 | Relógio: 58] Recebeu mensagem de P3. Dados: Dado_41
+[P2 | Relógio: 59] Evento de ENVIO para P1. Contador: 26, Estado: ON
+[P2 | Relógio: 62] Recebeu mensagem de P1. Dados: Dado_43
+[P2 | Relógio: 63] Evento de ENVIO para P1. Contador: 28, Estado: ON
+[P2 | Relógio: 64] Recebeu mensagem de P3. Dados: Dado_14
+[P2 | Relógio: 65] Evento INTERNO. Contador: 30, Estado: ON
+[P2 | Relógio: 66] Recebeu mensagem de P3. Dados: Dado_66
+[P2 | Relógio: 67] Evento de ENVIO para P3. Contador: 32, Estado: ON
+[P2 | Relógio: 70] Recebeu mensagem de P3. Dados: Dado_99
+[P2 | Relógio: 71] Evento de ENVIO para P3. Contador: 34, Estado: ON
+[P2 | Relógio: 72] Evento INTERNO. Contador: 35, Estado: ON
+[P2 | Relógio: 74] Recebeu mensagem de P3. Dados: Dado_99
+[P2 | Relógio: 75] Evento INTERNO. Contador: 37, Estado: OFF
+[P2 | Relógio: 76] Evento INTERNO. Contador: 38, Estado: ON
+[P2 | Relógio: 77] Recebeu mensagem de P1. Dados: Dado_18
+[P2 | Relógio: 78] Evento de ENVIO para P3. Contador: 40, Estado: ON
+[P2 | Relógio: 79] Evento INTERNO. Contador: 41, Estado: ON
+[P2 | Relógio: 84] Recebeu mensagem de P1. Dados: Dado_75
+[P2 | Relógio: 85] Evento de ENVIO para P1. Contador: 43, Estado: ON
+[P2 | Relógio: 88] Recebeu mensagem de P1. Dados: Dado_56
+[P2 | Relógio: 89] Evento de ENVIO para P3. Contador: 45, Estado: ON
+[P2 | Relógio: 90] Evento de ENVIO para P1. Contador: 46, Estado: ON
+[P2 | Relógio: 91] Evento de ENVIO para P1. Contador: 47, Estado: ON
+[P2 | Relógio: 92] Evento de ENVIO para P1. Contador: 48, Estado: ON
+[P2 | Relógio: 101] Recebeu mensagem de P3. Dados: Dado_24
+[P2 | Relógio: 102] Evento INTERNO. Contador: 50, Estado: ON
+[P2 | Relógio: 103] Recebeu mensagem de P1. Dados: Dado_53
+[P2 | Relógio: 104] Evento INTERNO. Contador: 52, Estado: ON
+[P2 | Relógio: 105] Evento de ENVIO para P1. Contador: 53, Estado: ON
+[P2 | Relógio: 106] Recebeu mensagem de P3. Dados: Dado_49
+[P2 | Relógio: 107] Evento INTERNO. Contador: 55, Estado: ON
+[P2 | Relógio: 108] Evento de ENVIO para P3. Contador: 56, Estado: ON
+[P2 | Relógio: 111] Recebeu mensagem de P3. Dados: Dado_15
+[P2 | Relógio: 112] Evento INTERNO. Contador: 58, Estado: ON
+[P2 | Relógio: 113] Evento de ENVIO para P1. Contador: 59, Estado: ON
+[P2 | Relógio: 114] Evento INTERNO. Contador: 60, Estado: OFF
+[P2 | Relógio: 118] Recebeu mensagem de P1. Dados: Dado_3
+[P2 | Relógio: 119] Evento INTERNO. Contador: 62, Estado: ON
+[P2 | Relógio: 120] Recebeu mensagem de P3. Dados: Dado_54
+[P2 | Relógio: 123] Recebeu mensagem de P3. Dados: Dado_7
+[P2 | Relógio: 124] Evento de ENVIO para P1. Contador: 65, Estado: ON
+[P2 | Relógio: 125] Recebeu mensagem de P3. Dados: Dado_55
+[P2 | Relógio: 126] Evento de ENVIO para P1. Contador: 67, Estado: ON
+[P2 | Relógio: 127] Recebeu mensagem de P3. Dados: Dado_19
+[P2 | Relógio: 128] Evento de ENVIO para P3. Contador: 69, Estado: ON
+[P2 | Relógio: 129] Evento de ENVIO para P1. Contador: 70, Estado: ON
+[P2 | Relógio: 135] Recebeu mensagem de P3. Dados: Dado_96
+[P2 | Relógio: 136] Evento de ENVIO para P1. Contador: 72, Estado: ON
+[P2 | Relógio: 137] Evento INTERNO. Contador: 73, Estado: ON
+[P2 | Relógio: 140] Recebeu mensagem de P1. Dados: Dado_86
+[P2 | Relógio: 141] Recebeu mensagem de P3. Dados: Dado_10
+[P2 | Relógio: 142] Evento de ENVIO para P1. Contador: 76, Estado: ON
+[P2 | Relógio: 145] Recebeu mensagem de P1. Dados: Dado_27
+[P2 | Relógio: 146] Evento INTERNO. Contador: 78, Estado: ON
+[P2 | Relógio: 147] Recebeu mensagem de P3. Dados: Dado_15
+[P2 | Relógio: 148] Evento de ENVIO para P1. Contador: 80, Estado: ON
+[P2 | Relógio: 152] Recebeu mensagem de P1. Dados: Dado_61
+[P2 | Relógio: 153] Evento INTERNO. Contador: 82, Estado: ON
+[P2 | Relógio: 154] Recebeu mensagem de P3. Dados: Dado_87
+[P2 | Relógio: 155] Evento de ENVIO para P1. Contador: 84, Estado: ON
+[P2 | Relógio: 156] Recebeu mensagem de P3. Dados: Dado_85
+[P2 | Relógio: 157] Evento de ENVIO para P3. Contador: 86, Estado: ON
+[P2 | Relógio: 161] Recebeu mensagem de P3. Dados: Dado_23
+[P2 | Relógio: 162] Evento de ENVIO para P3. Contador: 88, Estado: ON
+[P2 | Relógio: 163] Evento de ENVIO para P3. Contador: 89, Estado: ON
+[P2 | Relógio: 164] Evento de ENVIO para P1. Contador: 90, Estado: ON
+[P2 | Relógio: 167] Recebeu mensagem de P3. Dados: Dado_67
+[P2 | Relógio: 168] Recebeu mensagem de P1. Dados: Dado_89
+[P2 | Relógio: 169] Evento INTERNO. Contador: 93, Estado: OFF
+[P2 | Relógio: 170] Recebeu mensagem de P3. Dados: Dado_65
+[P2 | Relógio: 171] Evento de ENVIO para P3. Contador: 95, Estado: OFF
+[P2 | Relógio: 175] Recebeu mensagem de P3. Dados: Dado_68
+[P2 | Relógio: 176] Evento INTERNO. Contador: 97, Estado: ON
+[P2 | Relógio: 177] Recebeu mensagem de P1. Dados: Dado_21
+[P2 | Relógio: 178] Evento de ENVIO para P1. Contador: 99, Estado: ON
+[P2 | Relógio: 179] Evento INTERNO. Contador: 100, Estado: OFF
+[P2 | Relógio: 180] Evento de ENVIO para P3. Contador: 101, Estado: OFF
+[P2 | Relógio: 181] Evento de ENVIO para P1. Contador: 102, Estado: OFF
+[P2 | Relógio: 182] Evento de ENVIO para P1. Contador: 103, Estado: OFF
+[P2 | Relógio: 195] Recebeu mensagem de P1. Dados: Dado_84
+[P2 | Relógio: 196] Recebeu mensagem de P3. Dados: Dado_93
+[P2 | Relógio: 197] Evento de ENVIO para P3. Contador: 106, Estado: OFF
+[P2 | Relógio: 198] Evento de ENVIO para P1. Contador: 107, Estado: OFF
+[P2 | Relógio: 203] Recebeu mensagem de P3. Dados: Dado_39
+[P2 | Relógio: 204] Evento de ENVIO para P3. Contador: 109, Estado: OFF
+[P2 | Relógio: 205] Evento de ENVIO para P1. Contador: 110, Estado: OFF
+[P2 | Relógio: 206] Evento INTERNO. Contador: 111, Estado: OFF
+[P2 | Relógio: 207] Evento de ENVIO para P3. Contador: 112, Estado: OFF
+[P2 | Relógio: 212] Recebeu mensagem de P1. Dados: Dado_80
+[P2 | Relógio: 213] Evento de ENVIO para P3. Contador: 114, Estado: OFF
+[P2 | Relógio: 215] Recebeu mensagem de P1. Dados: Dado_66
+[P2 | Relógio: 216] Evento de ENVIO para P1. Contador: 116, Estado: OFF
+[P2 | Relógio: 217] Recebeu mensagem de P3. Dados: Dado_88
+[P2 | Relógio: 219] Recebeu mensagem de P1. Dados: Dado_2
+[P2 | Relógio: 220] Evento de ENVIO para P3. Contador: 119, Estado: OFF
+[P2 | Relógio: 221] Evento INTERNO. Contador: 120, Estado: OFF
+[P2 | Relógio: 222] Evento INTERNO. Contador: 121, Estado: OFF
+[P2 | Relógio: 227] Recebeu mensagem de P1. Dados: Dado_51
+[P2 | Relógio: 228] Evento de ENVIO para P1. Contador: 123, Estado: OFF
+[P2 | Relógio: 229] Evento INTERNO. Contador: 124, Estado: OFF
+[P2 | Relógio: 235] Recebeu mensagem de P1. Dados: Dado_24
+[P2 | Relógio: 236] Recebeu mensagem de P3. Dados: Dado_59
+[P2 | Relógio: 237] Evento INTERNO. Contador: 127, Estado: OFF
+[P2 | Relógio: 238] Evento INTERNO. Contador: 128, Estado: OFF
+[P2 | Relógio: 239] Evento de ENVIO para P3. Contador: 129, Estado: OFF
+[P2 | Relógio: 243] Recebeu mensagem de P3. Dados: Dado_46
+[P2 | Relógio: 244] Evento INTERNO. Contador: 131, Estado: OFF
+[P2 | Relógio: 245] Recebeu mensagem de P3. Dados: Dado_57
+[P2 | Relógio: 246] Evento INTERNO. Contador: 133, Estado: OFF
+[P2 | Relógio: 247] Evento INTERNO. Contador: 134, Estado: OFF
+[P2 | Relógio: 248] Evento de ENVIO para P3. Contador: 135, Estado: OFF
+[P2 | Relógio: 249] Evento INTERNO. Contador: 136, Estado: ON
+[P2 | Relógio: 250] Evento de ENVIO para P1. Contador: 137, Estado: ON
+[P2 | Relógio: 254] Recebeu mensagem de P3. Dados: Dado_68
+[P2 | Relógio: 256] Recebeu mensagem de P1. Dados: Dado_51
+[P2 | Relógio: 257] Evento de ENVIO para P3. Contador: 140, Estado: ON
+[P2 | Relógio: 258] Evento INTERNO. Contador: 141, Estado: ON
+[P2 | Relógio: 261] Recebeu mensagem de P3. Dados: Dado_20
+[P2 | Relógio: 262] Evento INTERNO. Contador: 143, Estado: ON
+[P2 | Relógio: 263] Evento de ENVIO para P3. Contador: 144, Estado: ON
+[P2 | Relógio: 264] Evento INTERNO. Contador: 145, Estado: ON
+[P2 | Relógio: 265] Evento de ENVIO para P1. Contador: 146, Estado: ON
+[P2 | Relógio: 271] Recebeu mensagem de P3. Dados: Dado_35
+[P2 | Relógio: 272] Recebeu mensagem de P1. Dados: Dado_43
+[P2 | Relógio: 273] Evento INTERNO. Contador: 149, Estado: ON
+[P2 | Relógio: 274] Evento de ENVIO para P3. Contador: 150, Estado: ON
+[P2 | Relógio: 278] Recebeu mensagem de P3. Dados: Dado_59
+[P2 | Relógio: 279] Evento INTERNO. Contador: 152, Estado: ON
+[P2 | Relógio: 280] Evento de ENVIO para P1. Contador: 153, Estado: ON
+[P2 | Relógio: 281] Evento de ENVIO para P1. Contador: 154, Estado: ON
+[P2 | Relógio: 282] Evento de ENVIO para P1. Contador: 155, Estado: ON
+[P2 | Relógio: 283] Evento de ENVIO para P3. Contador: 156, Estado: ON
+[P2 | Relógio: 284] Evento de ENVIO para P1. Contador: 157, Estado: ON
+[P2 | Relógio: 285] Evento de ENVIO para P3. Contador: 158, Estado: ON
+[P2 | Relógio: 286] Evento de ENVIO para P3. Contador: 159, Estado: ON
+[P2 | Relógio: 295] Recebeu mensagem de P3. Dados: Dado_11
+[P2 | Relógio: 296] Evento de ENVIO para P1. Contador: 161, Estado: ON
+[P2 | Relógio: 299] Recebeu mensagem de P1. Dados: Dado_95
+[P2 | Relógio: 300] Evento INTERNO. Contador: 163, Estado: OFF
+[P2 | Relógio: 301] Evento INTERNO. Contador: 164, Estado: ON
+[P2 | Relógio: 304] Recebeu mensagem de P3. Dados: Dado_96
+[P2 | Relógio: 305] Evento de ENVIO para P1. Contador: 166, Estado: ON
+[P2 | Relógio: 306] Evento INTERNO. Contador: 167, Estado: OFF
+[P2 | Relógio: 307] Evento de ENVIO para P3. Contador: 168, Estado: OFF
+[P2 | Relógio: 308] Evento de ENVIO para P3. Contador: 169, Estado: OFF
+[P2 | Relógio: 309] Evento de ENVIO para P3. Contador: 170, Estado: OFF
+[P2 | Relógio: 310] Evento de ENVIO para P1. Contador: 171, Estado: OFF
+[P2 | Relógio: 311] Evento de ENVIO para P3. Contador: 172, Estado: OFF
+[P2 | Relógio: 312] Evento de ENVIO para P3. Contador: 173, Estado: OFF
+[P2 | Relógio: 324] Recebeu mensagem de P3. Dados: Dado_6
+[P2 | Relógio: 325] Recebeu mensagem de P1. Dados: Dado_60
+[P2 | Relógio: 326] Recebeu mensagem de P3. Dados: Dado_17
+[P2 | Relógio: 327] Evento de ENVIO para P3. Contador: 177, Estado: OFF
+[P2 | Relógio: 328] Evento INTERNO. Contador: 178, Estado: OFF
+[P2 | Relógio: 329] Evento INTERNO. Contador: 179, Estado: OFF
+[P2 | Relógio: 334] Recebeu mensagem de P3. Dados: Dado_97
+[P2 | Relógio: 335] Recebeu mensagem de P3. Dados: Dado_77
+[P2 | Relógio: 336] Evento de ENVIO para P1. Contador: 182, Estado: OFF
+[P2 | Relógio: 337] Evento INTERNO. Contador: 183, Estado: OFF
+[P2 | Relógio: 338] Evento INTERNO. Contador: 184, Estado: OFF
+[P2 | Relógio: 339] Evento de ENVIO para P1. Contador: 185, Estado: OFF
+[P2 | Relógio: 340] Evento de ENVIO para P1. Contador: 186, Estado: OFF
+[P2 | Relógio: 341] Evento INTERNO. Contador: 187, Estado: OFF
+[P2 | Relógio: 342] Evento INTERNO. Contador: 188, Estado: OFF
+[P2 | Relógio: 343] Evento de ENVIO para P1. Contador: 189, Estado: OFF
+[P2 | Relógio: 344] Evento INTERNO. Contador: 190, Estado: OFF
+[P2 | Relógio: 362] Recebeu mensagem de P3. Dados: Dado_63
+[P2 | Relógio: 363] Evento de ENVIO para P1. Contador: 192, Estado: OFF
+[P2 | Relógio: 366] Recebeu mensagem de P1. Dados: Dado_98
+[P2 | Relógio: 367] Evento de ENVIO para P3. Contador: 194, Estado: OFF
+[P2 | Relógio: 370] Recebeu mensagem de P3. Dados: Dado_77
+[P2 | Relógio: 371] Evento de ENVIO para P3. Contador: 196, Estado: OFF
+[P2 | Relógio: 374] Recebeu mensagem de P3. Dados: Dado_98
+[P2 | Relógio: 375] Evento de ENVIO para P1. Contador: 198, Estado: OFF
+[P2 | Relógio: 376] Evento INTERNO. Contador: 199, Estado: OFF
+[P2 | Relógio: 377] Evento INTERNO. Contador: 200, Estado: OFF
+[P2 | Relógio: 378] Evento de ENVIO para P3. Contador: 201, Estado: OFF
+[P2 | Relógio: 384] Recebeu mensagem de P1. Dados: Dado_4
+[P2 | Relógio: 385] Recebeu mensagem de P3. Dados: Dado_41
+[P2 | Relógio: 386] Evento de ENVIO para P3. Contador: 204, Estado: OFF
+[P2 | Relógio: 390] Recebeu mensagem de P3. Dados: Dado_77
+[P2 | Relógio: 391] Evento de ENVIO para P1. Contador: 206, Estado: OFF
+[P2 | Relógio: 392] Evento de ENVIO para P1. Contador: 207, Estado: OFF
+[P2 | Relógio: 396] Recebeu mensagem de P3. Dados: Dado_67
+[P2 | Relógio: 397] Evento de ENVIO para P1. Contador: 209, Estado: OFF
+[P2 | Relógio: 400] Recebeu mensagem de P1. Dados: Dado_72
+[P2 | Relógio: 401] Evento de ENVIO para P1. Contador: 211, Estado: OFF
+[P2 | Relógio: 404] Recebeu mensagem de P1. Dados: Dado_26
+[P2 | Relógio: 405] Recebeu mensagem de P3. Dados: Dado_19
+[P2 | Relógio: 406] Recebeu mensagem de P1. Dados: Dado_89
+[P2 | Relógio: 407] Evento de ENVIO para P3. Contador: 215, Estado: OFF
+[P2 | Relógio: 408] Evento INTERNO. Contador: 216, Estado: ON
+[P2 | Relógio: 414] Recebeu mensagem de P1. Dados: Dado_14
+[P2 | Relógio: 415] Recebeu mensagem de P3. Dados: Dado_43
+[P2 | Relógio: 416] Evento INTERNO. Contador: 219, Estado: ON
+[P2 | Relógio: 417] Evento de ENVIO para P1. Contador: 220, Estado: ON
+[P2 | Relógio: 418] Evento INTERNO. Contador: 221, Estado: OFF
+[P2 | Relógio: 419] Evento de ENVIO para P3. Contador: 222, Estado: OFF
+[P2 | Relógio: 420] Evento INTERNO. Contador: 223, Estado: OFF
+[P2 | Relógio: 425] Recebeu mensagem de P1. Dados: Dado_26
+[P2 | Relógio: 426] Evento de ENVIO para P1. Contador: 225, Estado: OFF
+[P2 | Relógio: 427] Recebeu mensagem de P3. Dados: Dado_37
+[P2 | Relógio: 428] Evento de ENVIO para P1. Contador: 227, Estado: OFF
+[P2 | Relógio: 429] Evento INTERNO. Contador: 228, Estado: ON
+[P2 | Relógio: 430] Evento INTERNO. Contador: 229, Estado: OFF
+[P2 | Relógio: 431] Evento de ENVIO para P3. Contador: 230, Estado: OFF
+[P2 | Relógio: 432] Evento INTERNO. Contador: 231, Estado: ON
+[P2 | Relógio: 443] Recebeu mensagem de P1. Dados: Dado_85
+[P2 | Relógio: 444] Evento de ENVIO para P3. Contador: 233, Estado: ON
+[P2 | Relógio: 447] Recebeu mensagem de P3. Dados: Dado_89
+[P2 | Relógio: 448] Evento de ENVIO para P3. Contador: 235, Estado: ON
+[P2 | Relógio: 449] Evento INTERNO. Contador: 236, Estado: OFF
+[P2 | Relógio: 450] Evento INTERNO. Contador: 237, Estado: OFF
+[P2 | Relógio: 451] Evento de ENVIO para P1. Contador: 238, Estado: OFF
+[P2 | Relógio: 459] Recebeu mensagem de P3. Dados: Dado_75
+[P2 | Relógio: 460] Evento INTERNO. Contador: 240, Estado: ON
+[P2 | Relógio: 461] Evento de ENVIO para P3. Contador: 241, Estado: ON
+[P2 | Relógio: 462] Evento de ENVIO para P3. Contador: 242, Estado: ON
+[P2 | Relógio: 463] Evento de ENVIO para P3. Contador: 243, Estado: ON
+[P2 | Relógio: 464] Evento de ENVIO para P3. Contador: 244, Estado: ON
+[P2 | Relógio: 471] Recebeu mensagem de P3. Dados: Dado_29
+[P2 | Relógio: 472] Evento INTERNO. Contador: 246, Estado: ON
+[P2 | Relógio: 473] Evento INTERNO. Contador: 247, Estado: OFF
+[P2 | Relógio: 474] Evento INTERNO. Contador: 248, Estado: ON
+[P2 | Relógio: 476] Recebeu mensagem de P3. Dados: Dado_54
+[P2 | Relógio: 477] Evento de ENVIO para P1. Contador: 250, Estado: ON
+[P2 | Relógio: 478] Evento de ENVIO para P3. Contador: 251, Estado: ON
+[P2 | Relógio: 479] Evento de ENVIO para P1. Contador: 252, Estado: ON
+[P2 | Relógio: 480] Evento INTERNO. Contador: 253, Estado: ON
+[P2 | Relógio: 492] Recebeu mensagem de P3. Dados: Dado_61
+[P2 | Relógio: 493] Recebeu mensagem de P3. Dados: Dado_91
+[P2 | Relógio: 494] Evento INTERNO. Contador: 256, Estado: ON
+[P2 | Relógio: 495] Evento INTERNO. Contador: 257, Estado: OFF
+[P2 | Relógio: 496] Evento INTERNO. Contador: 258, Estado: OFF
+[P2 | Relógio: 499] Recebeu mensagem de P1. Dados: Dado_51
+[P2 | Relógio: 500] Evento INTERNO. Contador: 260, Estado: OFF
+[P2 | Relógio: 501] Evento de ENVIO para P1. Contador: 261, Estado: OFF
+[P2 | Relógio: 504] Recebeu mensagem de P1. Dados: Dado_51
+[P2 | Relógio: 505] Evento INTERNO. Contador: 263, Estado: OFF
+[P2 | Relógio: 506] Evento INTERNO. Contador: 264, Estado: OFF
+[P2 | Relógio: 507] Recebeu mensagem de P1. Dados: Dado_56
+[P2 | Relógio: 508] Evento de ENVIO para P1. Contador: 266, Estado: OFF
+[P2 | Relógio: 509] Evento de ENVIO para P1. Contador: 267, Estado: OFF
+[P2 | Relógio: 510] Evento de ENVIO para P1. Contador: 268, Estado: OFF
+[P2 | Relógio: 511] Evento INTERNO. Contador: 269, Estado: OFF
+[P2 | Relógio: 512] Evento INTERNO. Contador: 270, Estado: OFF
+[P2 | Relógio: 518] Recebeu mensagem de P3. Dados: Dado_26
+[P2 | Relógio: 519] Evento INTERNO. Contador: 272, Estado: OFF
+[P2 | Relógio: 520] Evento de ENVIO para P1. Contador: 273, Estado: OFF
+[P2 | Relógio: 521] Evento de ENVIO para P3. Contador: 274, Estado: OFF
+[P2 | Relógio: 522] Evento de ENVIO para P3. Contador: 275, Estado: OFF
+[P2 | Relógio: 523] Evento de ENVIO para P3. Contador: 276, Estado: OFF
+[P2 | Relógio: 533] Recebeu mensagem de P3. Dados: Dado_65
+[P2 | Relógio: 534] Recebeu mensagem de P3. Dados: Dado_44
+[P2 | Relógio: 535] Evento de ENVIO para P3. Contador: 279, Estado: OFF
+[P2 | Relógio: 538] Recebeu mensagem de P3. Dados: Dado_75
+[P2 | Relógio: 539] Evento de ENVIO para P1. Contador: 281, Estado: OFF
+[P2 | Relógio: 540] Evento INTERNO. Contador: 282, Estado: ON
+[P2 | Relógio: 541] Evento de ENVIO para P1. Contador: 283, Estado: ON
+[P2 | Relógio: 546] Recebeu mensagem de P3. Dados: Dado_36
+[P2 | Relógio: 547] Evento INTERNO. Contador: 285, Estado: ON
+[P2 | Relógio: 548] Evento de ENVIO para P3. Contador: 286, Estado: ON
+[P2 | Relógio: 556] Recebeu mensagem de P1. Dados: Dado_23
+[P2 | Relógio: 557] Evento de ENVIO para P1. Contador: 288, Estado: ON
+[P2 | Relógio: 558] Evento de ENVIO para P1. Contador: 289, Estado: ON
+[P2 | Relógio: 559] Evento de ENVIO para P1. Contador: 290, Estado: ON
+[P2 | Relógio: 560] Evento INTERNO. Contador: 291, Estado: ON
+[P2 | Relógio: 561] Evento de ENVIO para P3. Contador: 292, Estado: ON
